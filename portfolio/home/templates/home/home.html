@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ohi | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background: linear-gradient(120deg, #0f2027, #203a43, #2c5364); color: #fff; min-height: 100vh; }
+
+        header { padding: 20px 60px; display: flex; justify-content: space-between; align-items: center; }
+        header h2 { color: #00e6e6; }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #00e6e6; }
+
+        .hero { height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero span { color: #00e6e6; }
+        .hero p { max-width: 600px; margin: 20px 0; font-size: 1.1rem; color: #dddddd; }
+
+        .btn { padding: 12px 28px; background: #00e6e6; color: #000; text-decoration: none; border-radius: 30px; font-weight: bold; transition: background 0.3s, transform 0.3s; }
+        .btn:hover { background: #00cccc; transform: scale(1.05); }
+
+        footer { text-align: center; padding: 15px; font-size: 0.9rem; color: #bbbbbb; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Ohi Yea Siam</h2>
+        <nav>
+            <a href="/home">Home</a>
+            <a href="/about">About</a>
+            <a href="/projects">Projects</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hello, I'm <span>Ohi</span></h1>
+        <p>I am a Computer Science student and aspiring Web Developer. I love building clean, simple, and functional web applications using Django.</p>
+        <a href="projects.html" class="btn">View My Work</a>
+    </section>
+
+    <footer>
+        © 2026 Ohi Yea Siam. All rights reserved.
+    </footer>
+
+</body>
+</html>
